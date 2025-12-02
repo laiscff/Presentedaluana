@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Sansation:wght@400;700&display=swap');
+
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+:root {
+    --cor-primaria: #FFE6C9;
+    --cor-secundaria: #FFA09B;
+    --cor-terciaria: #FCC6FF;
+    --cor-hover: #B771E5;
+    --fonte-principal: 'Sansation', sans-serif;
+}
+
+body {
+    box-sizing: border-box;
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+}
+
+.cabecalho {
+    background-color: var(--cor-secundaria);
+    padding: 27px 0px;
+}
+
+.cabecalho__menu {
+    display: flex;
+    align-items: center;
+    padding-left: 15%;
+    gap: 43px;    
+}
+
+.cabecalho__menu__link {
+    font-size: 1.6rem;
+    font-family: var(--fonte-principal);
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--cor-terciaria);
+}
+
+.cabecalho__menu__link:hover {
+    color: var(--cor-hover);
+}
+
+.apresentacao {
+  margin: 10% 8%;
+}
+
+.apresentacao__conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.apresentacao__conteudo__titulo {
+    font-size: 5rem;
+    font-family: var(--fonte-principal);
+    font-weight: 700;
+    width: 50%;
+}
+
+.apresentacao__conteudo__titulo strong {
+    color: var(--cor-terciaria);
+    border: 5px solid var(--cor-terciaria);
+    padding: 2px;
+}
+
+.apresentacao__conteudo__imagem {
+    width: 40%;
+    border: 11px solid var(--cor-terciaria);
+}
+
+.rodape {
+    color: var(--cor-terciaria);
+    background-color: var(--cor-secundaria);
+    padding: 27px 0px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.rodape__conteudo {
+    font-size: 1.5rem;
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+
+}
+
+.carta {
+    margin: 6% 8%;
+}
+
+.carta__conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:50px;
+}
+
+.carta__conteudo__titulo {
+    font-size: 4rem;
+    font-family: var(--fonte-principal);
+    color: var(--cor-terciaria);
+    border: 5px solid var(--cor-secundaria);
+    background-color: var(--cor-secundaria);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.carta__conteudo__paragrafo {
+    font-size: 2.25rem;
+    font-family: var(--fonte-principal);
+    color: var(--cor-secundaria);
+}
+
+.fotos {
+    margin: 5% 8%;
+}
+
+.fotos__titulo span {
+    display: inline-block;
+    border: 5px solid var(--cor-secundaria);
+    background-color: var(--cor-secundaria);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.fotos__titulo {
+    font-size: 4rem;
+    font-family: var(--fonte-principal);
+    color: var(--cor-terciaria);  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fotos__conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    column-gap: 150px;
+    row-gap: 47px;
+}
+
+@media (max-width: 1500px) {
+    .apresentacao__conteudo__titulo {
+        font-size: 4rem;
+    }
+}
+
+@media (max-width: 1300px) {
+    .apresentacao__conteudo__titulo {
+        font-size: 3.5rem;
+    }
+}
+
+@media (max-width: 1100px) {
+    .apresentacao__conteudo__titulo {
+        font-size: 3rem;
+    }
+
+    .carta__conteudo {
+        width: auto;
+    }
+
+    .carta__conteudo__titulo {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 780px) {
+    .apresentacao__conteudo {
+        flex-direction: column-reverse;
+        justify-content: center;
+        gap: 75px;
+    }    
+
+    .apresentacao__conteudo__titulo {
+        width: auto;
+        font-size: 3rem;
+        padding-bottom: 45%;
+    }
+
+    .carta__conteudo__titulo {
+        font-size: 2.5rem;
+    }
+
+    .carta__conteudo__paragrafo {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 490px) {
+    .cabecalho__menu {
+        padding: 0%;
+        justify-content: center;
+    }
+
+    .cabecalho__menu__link {
+        font-size: 1rem;
+    }
+
+    .apresentacao__conteudo__titulo {
+        font-size: 2.5rem;
+    }
+
+    .carta__conteudo__titulo {
+        font-size: 2rem;
+    }
+
+    .carta__conteudo__paragrafo {
+        font-size: 1.5rem;
+        padding-bottom: 45%;
+    }
+
+    .fotos__titulo {
+        font-size: 2.5rem;
+    }
+
+    .rodape__conteudo {
+        font-size: 1.4rem;
+    }
+}
